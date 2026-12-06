@@ -1,0 +1,6 @@
+{
+  "name": "GS Mart Stock MS",
+  "description": "GS Mart Stock MS – Grocery Shop Stock Management System for Coimbatore retail operations with bilingual Tamil & English UI, GST billing, inventory tracking, and reports.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
