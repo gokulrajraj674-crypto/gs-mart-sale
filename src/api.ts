@@ -29,7 +29,7 @@ export async function apiFetch<T>(path: string, options: RequestInit = {}): Prom
     headers.set('Authorization', `Bearer ${authToken}`);
   }
 
-  const response = await fetch(`/api/${path}`, {
+  const response = await fetch(`/api${path}`, {
     ...options,
     headers,
   });
